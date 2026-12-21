@@ -1,0 +1,4 @@
+stamp_ns,frame_id,ref_x_m,ref_y_m,ref_z_m,est_x_m,est_y_m,est_z_m
+0,odom,0,0,0,0,0,0
+50000000,odom,1,0,0,1,0,0
+100000000,odom,2,0,0,2,0.3,0.4

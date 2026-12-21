@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">Why a passing average can hide a bad sample</title>
+<desc id="desc">Three samples with position errors of 0, 0 and 0.5 m. The root mean square error passes the test but the maximum error exceeds 0.4 m.</desc>
+<style>text{font-family:system-ui,sans-serif;fill:#f3f7fb}.sm{font:15px monospace;fill:#abcdce}.stroke{stroke-dasharray:500;animation:draw 2s ease-out both}@keyframes draw{from{stroke-dashoffset:500}to{stroke-dashoffset:0}}@media(prefers-reduced-motion:reduce){.stroke{animation:none}}</style>
+<rect width="960" height="240" rx="12" fill="#0d2032"/>
+<text fill="#abcdce" font-family="monospace" font-size="15" x="36" y="43" class="sm">POSITION ERROR    /    SYNTHETIC TRACE</text>
+<path d="M36 179H540M36 89H540" stroke="#40627c" stroke-dasharray="5 5"/>
+<text fill="#abcdce" font-family="monospace" font-size="15" x="36" y="80" class="sm">0.40 m limit</text><path d="M55 179H274L493 66.5" stroke="#63d6c1" class="stroke" fill="none" stroke-width="3.5"/>
+<circle cx="55" cy="179" r="6" fill="#63d6c1"/><circle cx="274" cy="179" r="6" fill="#63d6c1"/><circle cx="493" cy="66.5" r="7" fill="#ffad7e"/>
+<g text-anchor="middle"><text fill="#abcdce" font-family="monospace" font-size="15" x="55" y="211" class="sm">0 ms</text><text fill="#abcdce" font-family="monospace" font-size="15" x="274" y="211" class="sm">50 ms</text><text fill="#abcdce" font-family="monospace" font-size="15" x="493" y="211" class="sm">100 ms</text></g>
+<path d="M583 36V206" stroke="#40627c"/>
+<text fill="#abcdce" font-family="monospace" font-size="15" x="625" y="62" class="sm">RMSE   /   PASS</text><text fill="#f3f7fb" font-family="sans-serif" x="625" y="104" font-size="35" font-weight="600">0.289 m</text>
+<text fill="#abcdce" font-family="monospace" font-size="15" x="625" y="151" class="sm">PEAK   /   FAIL</text><text fill="#ffad7e" font-family="sans-serif" x="625" y="193" font-size="35" font-weight="600" style="fill:#ffad7e">0.500 m</text>
+</svg>
