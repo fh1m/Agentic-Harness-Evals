@@ -35,3 +35,8 @@ The match is line 3. An agent can cite the file, line and SHA-256 digest, then i
 This public edition contains the [literal search](evidence.py), [position scorer](robot_evidence.py), the relevant [path check](work.py), a standalone command line and reproducible tests. The full harness coordinates work across OMP, Claude Code and Codex. These examples need no agent session, account or robot. They evaluate local artifacts independently of what an agent reports.
 
 [Muhammad Fahim Faisal](https://fh1m.me/) · [Mongla](https://github.com/fh1m/mongla_ws) · [Durbin](https://github.com/fh1m/durbin)
+
+
+## Licence
+
+[MIT](LICENSE). Use it, change it, and keep my name on it.
